@@ -90,7 +90,7 @@ cal.com  -> cal.com/stefan-kral-0beofc/30min
 stefan@kral:~$ gh stats larknafets --refresh 24h --top 3
 Repos ......... 15
 Commits ....... 928
-PRs ........... 103
+PRs ........... 105
 Merged ........ 94
 Lines of code . 142.3k (+110.3k / -32.0k)
 
