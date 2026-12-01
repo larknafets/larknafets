@@ -29,7 +29,7 @@ stefan@kral:~$ neofetch
 Name .......... Stefan Kral
 Role .......... Senior IT Consultant
 Location ...... ~/nordsee (remote-first, tide-driven)
-Uptime ........ 47.2 years (booted at 337 ppm)
+Uptime ........ 47.3 years (booted at 337 ppm)
 Focus ......... Sustainable IT, renewable energy, efficiency
 Optimizing .... Watts, bytes and meetings
 Mode .......... Cloudy with a chance of surplus
