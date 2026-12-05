@@ -64,9 +64,9 @@ PRs ........... 106
 Merged ........ 95
 Lines of code . 142.3k (+110.3k / -32.0k)
 
-nebenkostenrechner . 553 commits
-ha-addons .......... 38 commits
-gcs-connector-evcc . 17 commits
+nebenkostenrechner . 546 commits
+ha-addons .......... 37 commits
+gcs-connector-evcc . 16 commits
 ```
 
 ```console
