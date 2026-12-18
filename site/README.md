@@ -94,7 +94,7 @@ PRs ........... 107
 Merged ........ 96
 Lines of code . 142.4k (+110.5k / -32.0k)
 
-nebenkostenrechner . 460 commits
-ha-addons .......... 28 commits
+nebenkostenrechner . 454 commits
+ha-addons .......... 27 commits
 factory-testbed .... 9 commits
 ```
