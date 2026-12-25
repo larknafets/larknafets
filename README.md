@@ -59,13 +59,13 @@ fadad2b On time is the default, not a promise.
 ```console
 stefan@kral:~$ gh stats larknafets --refresh 24h --top 3
 Repos ......... 15
-Commits ....... 945
-PRs ........... 107
-Merged ........ 96
-Lines of code . 142.6k (+110.6k / -32.0k)
+Commits ....... 1025
+PRs ........... 110
+Merged ........ 99
+Lines of code . 148.0k (+115.1k / -32.9k)
 
-nebenkostenrechner . 455 commits
-ha-addons .......... 27 commits
+nebenkostenrechner . 531 commits
+ha-addons .......... 29 commits
 factory-testbed .... 9 commits
 ```
 
