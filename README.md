@@ -42,7 +42,7 @@ stefan@kral:~$ neofetch
 Name .......... Stefan Kral
 Role .......... Senior IT Consultant
 Location ...... ~/nordsee (remote-first, tide-driven)
-Uptime ........ 47.3 years (booted at 337 ppm)
+Uptime ........ 47.4 years (booted at 337 ppm)
 Focus ......... Sustainable IT, renewable energy, efficiency
 Optimizing .... Watts, bytes and meetings
 Mode .......... Cloudy with a chance of surplus
@@ -59,13 +59,13 @@ fadad2b On time is the default, not a promise.
 ```console
 stefan@kral:~$ gh stats larknafets --refresh 24h --top 3
 Repos ......... 15
-Commits ....... 1472
-PRs ........... 141
-Merged ........ 129
-Lines of code . 186.5k (+143.1k / -43.4k)
+Commits ....... 1548
+PRs ........... 147
+Merged ........ 135
+Lines of code . 193.0k (+147.9k / -45.1k)
 
-nebenkostenrechner . 930 commits
-ha-addons .......... 41 commits
+nebenkostenrechner . 978 commits
+ha-addons .......... 45 commits
 gcs-connector-evcc . 10 commits
 ```
 
